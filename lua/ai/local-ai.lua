@@ -1,0 +1,34 @@
+return {}
+-------------------------------------------------------------------------
+-- 🧠 Local AI Model (Ollama / LM Studio / HuggingFace)
+-------------------------------------------------------------------------
+-- return {
+--   "huggingface/llm.nvim",
+--   event = "VeryLazy",
+--   dependencies = { "nvim-lua/plenary.nvim" },
+--   opts = {
+--     model = "codellama:7b", -- You can use "llama3:8b", "phi3", etc.
+--     backend = "ollama", -- Options: "ollama", "lmstudio", or "local"
+--     accept_keymap = "<C-y>", -- Accept inline suggestion
+--     debounce_ms = 120,
+--     ui = {
+--       border = "rounded",
+--       width = 80,
+--       height = 20,
+--     },
+--     prompt = {
+--       completion = "Continue this code naturally:",
+--       doc = "Explain this code snippet:",
+--       test = "Generate a test case for this code:",
+--       refactor = "Refactor this code for clarity:",
+--     },
+--   },
+--   config = function(_, opts)
+--     require("llm").setup(opts)
+--
+--     -- Manual AI actions (Visual mode)
+--     vim.keymap.set("v", "<leader>ai", ":LLMComplete<CR>", { desc = "AI: Complete code" })
+--     vim.keymap.set("v", "<leader>ae", ":LLMExplain<CR>", { desc = "AI: Explain code" })
+--     vim.keymap.set("v", "<leader>ar", ":LLMRefactor<CR>", { desc = "AI: Refactor code" })
+--   end,
+-- }

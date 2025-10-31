@@ -1,0 +1,34 @@
+# ======================================
+# 🪶 Stylua Configuration for Neovim Lua
+# ======================================
+
+# Lua syntax to support (Luajit used by Neovim)
+syntax = "LuaJIT"
+
+# Preferred line length
+column_width = 120
+
+# End-of-line style
+line_endings = "Unix"
+
+# Indentation settings
+indent_type = "Spaces"
+indent_width = 2
+
+# String quote preferences
+quote_style = "AutoPreferDouble"
+
+# Function call parentheses rule
+# Keeps consistent explicit calls like require("plugin")
+call_parentheses = "Always"
+
+# No space between function name and parenthesis
+space_after_function_names = "Never"
+
+# Don't preserve blank lines around blocks
+block_newline_gaps = "Never"
+
+# Keep statements expanded (more readable config)
+collapse_simple_statement = "Never"
+
+
